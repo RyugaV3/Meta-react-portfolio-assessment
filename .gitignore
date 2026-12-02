@@ -27,4 +27,9 @@ yarn-error.log*
 
 # Original coursework materials
 /INSTRUCTIONS.md
-/screenshots/
+/screenshots/*
+
+# Completed assessment screenshots
+!/screenshots/landing-section.png
+!/screenshots/projects-section.png
+!/screenshots/contact-section.png
