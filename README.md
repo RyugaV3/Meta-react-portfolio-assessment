@@ -61,13 +61,15 @@ Open `http://localhost:3000` in your browser.
 
 ## Acknowledgements
 
-- **Course Provider:** Meta Platforms, Inc.
+- **Course Provider:** [Meta Platforms, Inc.](https://about.meta.com/)
 - **Course:** Advanced React
-- **Learning Platform:** Coursera
+- **Learning Platform:** [Coursera](https://www.coursera.org/)
 - **Assessment:** Portfolio Project
 
-The original application structure, starter code, design foundation and assessment requirements were provided by Meta.
+Credit is given to Meta Platforms, Inc. for the original project concept, application structure, starter code, design foundation and assessment requirements.
 
-The assessment was completed with assistance with ChatGPT for implementation guidance, troubleshooting and refinement.
+This repository serves as documentation of the completed educational coursework. All original course materials and supplied assets retain their respective ownership.
+
+---
 
 **Assessment completed by Joshua Chong.**
