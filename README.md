@@ -20,6 +20,8 @@ A single-page developer portfolio application completed as part of the **Advance
 
 This guided assessment focuses on applying React concepts and integrating third-party libraries within a provided application structure.
 
+The application uses fictional portfolio content and simulated contact form submissions as part of the original assessment.
+
 The portfolio consists of:
 
 - Header with social media links and internal section navigation.
